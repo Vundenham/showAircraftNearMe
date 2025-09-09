@@ -4,13 +4,13 @@ from selenium.webdriver.firefox.options import Options
 import time
 
 # Set location here
-myLat = 
-myLon = 
-url = "http://192.168.40.187/skyaware/data/aircraft.json"
-deg = 0.7
-# ublock_path = "/home/user/piAwareOverhead/ublock_origin-1.65.0.xpi" # Path for ublock origin .xpi for firefox
+   myLat = myLatCordinate
+   myLon = myLongCordinate
+url = "http://192.168.40.187/skyaware/data/aircraft.json" # Where we pull our data from. Change the IP to whatever you need.
+deg = 0.6
 
-# Didn't know how else to get the tail number without too much effort other than an API
+
+# Didn't know how else to get the tail number without storing local database of tail numbers
 def get_tail_number(hexCode):
     url = f"https://opensky-network.org/api/metadata/aircraft/icao/{hexCode}"
     try:
